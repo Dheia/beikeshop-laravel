@@ -101,7 +101,7 @@ $data = $plugin['data'];
     <div class="d-flex justify-content-center align-items-center" id="code-info"></div>
   </div>
 
-  <el-dialog title="{{ __('admin/marketing.set_token') }}" :close-on-click-modal="false"
+  <el-dialog title="{{ __('admin/marketing.bind_bk_token') }}" :close-on-click-modal="false"
     :visible.sync="setTokenDialog.show" width="520px" @close="dialogOnClose">
 
     <div class="login-wrap mb-4 px-2" style="margin-top: -20px">

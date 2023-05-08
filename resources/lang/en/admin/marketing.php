@@ -38,4 +38,5 @@ return [
     'to_update'               => 'To Upgrade',
     'bk_register_hint' => 'Register a new account with <a href="https://beikeshop.com/account" target="_blank">beikeshop.com</a>',
     'bk_login_hint' => 'login with <a href="https://beikeshop.com/account" target="_blank">beikeshop.com</a> account',
+    'bind_bk_token'                       => 'Bind BeikeShop account and get Token automatically',
 ];
