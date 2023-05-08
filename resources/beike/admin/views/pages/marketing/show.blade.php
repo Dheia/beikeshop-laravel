@@ -105,10 +105,6 @@ $data = $plugin['data'];
     :visible.sync="setTokenDialog.show" width="520px" @close="dialogOnClose">
 
     <div class="login-wrap mb-4 px-2" style="margin-top: -20px">
-      <div class="alert alert-info" role="alert">
-        <i class="bi bi-question-circle"></i> A simple info alert—check it out!
-      </div>
-
       <ul class="nav nav-tabs nav-bordered mb-3" role="tablist">
         <li class="nav-item flex-1 text-center" role="presentation">
           <button class="nav-link active w-100" data-bs-toggle="tab" data-bs-target="#tab-login" type="button" >{{ __('shop/login.login') }}</button>
@@ -120,6 +116,10 @@ $data = $plugin['data'];
 
       <div class="tab-content">
         <div class="tab-pane fade show active" id="tab-login">
+          <div class="alert alert-info" role="alert">
+            <i class="bi bi-question-circle"></i> {!! __('admin/marketing.bk_login_hint') !!}
+          </div>
+
           <el-form ref="loginForm" :model="loginForm" :rules="loginRules">
             <el-form-item label="{{ __('shop/login.email') }}" prop="email">
               <el-input @keyup.enter.native="checkedBtnLogin('loginForm')" v-model="loginForm.email"
@@ -139,6 +139,10 @@ $data = $plugin['data'];
         </div>
 
         <div class="tab-pane fade" id="tab-register">
+          <div class="alert alert-info" role="alert">
+            <i class="bi bi-question-circle"></i> {!! __('admin/marketing.bk_register_hint') !!}
+          </div>
+
           <el-form ref="registerForm" :model="registerForm" :rules="registeRules">
             <el-form-item label="{{ __('admin/customer.user_name') }}" prop="name">
               <el-input @keyup.enter.native="checkedBtnLogin('registerForm')" v-model="registerForm.name"
