@@ -249,10 +249,10 @@ $data = $plugin['data'];
 
     methods: {
       checkedBtnLogin(form) {
-        let _data = this.loginForm, url = '/login'
+        let _data = this.loginForm, url = `${config.api_url}/api/login?domain=${config.app_url}`
 
         if (form == 'registerForm') {
-          _data = this.registerForm, url = '/register'
+          _data = this.registerForm, url = `${config.api_url}/api/register?domain=${config.app_url}`
         }
 
         this.$refs['loginForm'].clearValidate();
@@ -263,8 +263,6 @@ $data = $plugin['data'];
             layer.msg('{{ __('shop/login.check_form') }}', () => {})
             return;
           }
-
-          return;
 
           $http.post(url, _data).then((res) => {
             layer.msg(res.message)
