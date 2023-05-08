@@ -240,7 +240,7 @@ $data = $plugin['data'];
 
     methods: {
       checkedBtnLogin(form) {
-        let _data = this.loginForm, url = `${config.api_url}/api/login?domain=${config.app_url}111`
+        let _data = this.loginForm, url = `${config.api_url}/api/login?domain=${config.app_url}`
 
         if (form == 'registerForm') {
           _data = this.registerForm, url = `${config.api_url}/api/register?domain=${config.app_url}`
